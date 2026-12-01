@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-01
+### Fixed
+- Send, receive and outgoing-activity icons rendering as warning icons in MetaMask
+  - MetaMask no longer supports the `send`, `receive` and `minus` icon names, so they are replaced with `arrow-2-up-right`, `received` and `minus-bold`
+  - Affects the dashboard header, QRC20 token send buttons, and the activity and history lists
+
 ## [1.0.0] - 2026-04-11
 ### Added
 - **New UI Components**
@@ -70,7 +76,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the snap.
 
-[Unreleased]: https://github.com/qtumproject/qtum-extension-wallet/compare/1.0.0...HEAD
+[Unreleased]: https://github.com/qtumproject/qtum-extension-wallet/compare/1.0.1...HEAD
+[1.0.1]: https://github.com/qtumproject/qtum-extension-wallet/compare/1.0.0...1.0.1
 [1.0.0]: https://github.com/qtumproject/qtum-extension-wallet/compare/0.2.0...1.0.0
 [0.2.0]: https://github.com/qtumproject/qtum-extension-wallet/compare/0.1.0...0.2.0
 [0.1.0]: https://github.com/qtumproject/qtum-extension-wallet/releases/tag/0.1.0
